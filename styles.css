@@ -1,0 +1,89 @@
+/* 
+Image effect: the image slightly zooms in and adds a blue shadow on hover.
+Button effect: the button changes color and rotates a little on hover.
+*/
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #e9f1f7;
+    color: #222;
+    margin: 0;
+}
+
+header {
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header p {
+    margin-top: 10px;
+}
+
+main {
+    width: 80%;
+    margin: 20px auto;
+}
+
+.box {
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.yusuke-image {
+    width: 300px;
+    max-width: 100%;
+    border-radius: 8px;
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.yusuke-image:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #4ea8de;
+}
+
+.effect-button {
+    background-color: #457b9d;
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.effect-button:hover {
+    background-color: #1d3557;
+    transform: rotate(-3deg);
+}
+
+a {
+    color: #1d4ed8;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #FFA500;
+}
+
+footer {
+    background-color: #1d3557;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+footer a {
+    color: white;
+}
+
+footer a:hover {
+    color: #FFA500;
+}
